@@ -1,0 +1,151 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Can I Know About U 💜</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 20% 10%,#c48cff,#7137a5 35%,#24102f 80%);font-family:system-ui;color:white}.app{width:min(94vw,460px);height:min(94vh,780px);border-radius:35px;overflow:hidden;background:#ffffff18;border:1px solid #ffffff40;backdrop-filter:blur(20px);box-shadow:0 30px 100px #16071faa}.page{display:none;height:100%;padding:30px 24px;text-align:center;position:relative;opacity:0;transform:translateY(14px) scale(.98)}.active{display:flex;flex-direction:column;justify-content:center;align-items:center;animation:pageIn .55s cubic-bezier(.2,.8,.2,1) forwards}@keyframes pageIn{to{opacity:1;transform:translateY(0) scale(1)}}@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(3deg)}}@keyframes twinkle{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #e7b6ff00}50%{box-shadow:0 0 0 10px #e7b6ff18}}@keyframes slideIn{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}.stars{animation:twinkle 2s ease-in-out infinite}.hero{animation:float 3s ease-in-out infinite}.toy{animation:float 3.5s ease-in-out infinite}.btn{transition:transform .2s,filter .2s;animation:pulse 2.4s infinite}.btn:hover{transform:translateY(-3px);filter:brightness(1.1)}.btn:active{transform:scale(.97)}.sticker{animation:slideIn .45s ease both}#box h2,#box p,#box textarea,#box .nav{animation:slideIn .5s ease both}#box textarea{transition:border-color .2s,box-shadow .2s}#box textarea:focus{border-color:#e7b6ff;box-shadow:0 0 0 4px #e7b6ff18}.progress .bar{transition:width .5s cubic-bezier(.2,.8,.2,1)}.stars{font-size:24px;letter-spacing:8px}.hero{font-size:58px;margin:14px}h1{font:40px Georgia;color:#fff;margin:10px}h2{font:28px Georgia;color:#fff}p{line-height:1.6;color:#eadcf5}.badge{padding:8px 13px;border:1px solid #ffffff40;border-radius:99px;background:#ffffff15;font-size:11px}.btn{width:100%;padding:15px;border:0;border-radius:17px;background:linear-gradient(100deg,#7436ad,#a956d5,#e66da8);color:white;font-weight:bold;font-size:15px;margin-top:12px}.top{width:100%;display:flex;justify-content:space-between;font-size:11px}.pill{padding:7px 10px;border-radius:99px;background:#ffffff18}.progress{width:100%;height:6px;background:#ffffff22;margin:12px 0 25px;border-radius:9px}.bar{height:100%;background:#e7b6ff;border-radius:9px}textarea{width:100%;height:145px;border:1px solid #ffffff55;border-radius:18px;padding:15px;font:16px system-ui;resize:none;outline:0}.nav{display:grid;grid-template-columns:1fr 1.4fr;gap:9px;width:100%;margin-top:10px}.back{border:1px solid #ffffff45;border-radius:17px;background:#ffffff14;color:#fff;padding:14px}.sticker{font-size:52px}.toy{position:absolute;font-size:35px;opacity:.8}.a{left:15px;bottom:28px}.b{right:15px;bottom:28px}.footer{position:absolute;bottom:12px;font-size:10px;color:#ccb7d7;width:100%;left:0}.note{font-size:11px;color:#d9c6e5}.status{margin-top:10px;padding:12px;border-radius:14px;background:#ffffff18;border:1px solid #ffffff30}.quote{font:20px/1.6 Georgia;color:#f4e7ff}
+</style></head><body><div class="app">
+<section class="page active" id="start"><div class="stars">✦ ✧ ★ ✧ ✦</div><div class="hero">🌷</div><div class="badge">A LITTLE SURPRISE 💜</div><h1>Hey Samaira 💜</h1><p>I made something small…<br>just for you ✨</p><button class="btn" onclick="intro()">Let's Begin 🧸</button><div class="toy a">🧸💗</div><div class="toy b">🐰</div><div class="footer">Developed with ✦ by Harshit</div></section>
+<section class="page" id="intro">
+<div class="hero">💜🧸</div>
+<div class="badge">FRANKLY & SINCERELY 🌷</div>
+<h1>Can I know a little about you? 💜</h1>
+<p>Frankly & sincerely — only share what you're comfortable with. ✨</p>
+<div style="width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px">
+<button class="btn" onclick="begin()">Yes 💜</button>
+<button class="back" style="border-radius:17px" onclick="chooseNo()">No 🌷</button>
+</div>
+<div class="toy a">🧸</div><div class="toy b">🐰</div>
+<div class="footer">Developed with ✦ by Harshit</div>
+</section>
+<section class="page" id="quiz"><div class="top"><span>TELL ME ABOUT YOU ✦</span><span class="pill" id="count">01 / "+String(qs.length).padStart(2,"0")+"</span></div><div class="progress"><div class="bar" id="bar"></div></div><div id="box" style="width:100%"></div><div class="toy a">🧸</div><div class="toy b">🐼</div><div class="footer">Developed with ✦ by Harshit</div></section>
+<section class="page" id="sad">
+<div class="hero">🌧️💜</div>
+<div class="badge">MAYBE SOME OTHER TIME 🌷</div>
+<h1>It's okay… 🧸</h1>
+<div class="quote">“Some things are better left for another day.<br>Still, I hope life gives you plenty of reasons to smile. 💜<br><br>Take care, Samaira. 🌷”</div>
+<div class="toy a">🧸</div><div class="toy b">🌙</div>
+<div class="footer">Developed with ✦ by Harshit</div>
+</section>
+
+<section class="page" id="final"><div class="stars">✦ ✧ 💜 ✧ ✦</div><div class="hero">🧸💜</div><div class="badge">ALMOST DONE 🌷</div><h1>Thank you for being frank! ✨</h1><div class="quote">“Thank you for sharing a little piece of yourself. 💜<br>Sometimes the simplest answers tell the most beautiful stories. 🌷<br><br>Keep smiling, keep being yourself, and never forget how special your little moments can be. ✨”</div><button class="btn" onclick="submit()">Submit My Answers 💌</button><div class="note">By tapping Submit, your answers are shared with Harshit.</div><div id="status"></div><div class="toy a">🧸💗</div><div class="toy b">🐰💜</div><div class="footer">Developed with ✦ by Harshit</div></section>
+
+<form name="samaira-answers" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="netlifyForm" style="display:none">
+  <input type="hidden" name="form-name" value="samaira-answers">
+  <input type="hidden" name="bot-field">
+  <input type="hidden" name="answers" id="netlifyAnswers">
+</form>
+</div>
+<script>
+const qs=[
+["🎧","What's your favourite song right now?"],
+["🍕","What's your favourite food?"],
+["🌍","If you could go anywhere for a tour, where would you love to go?"],
+["💜","Which one item can instantly make you happy?"]
+];
+let i=0,ans=[];
+
+function page(id){
+  document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));
+  const target=document.getElementById(id);
+  if(target) target.classList.add("active");
+}
+
+function intro(){ page("intro"); }
+
+function begin(){
+  i=0;
+  ans=[];
+  page("quiz");
+  render();
+}
+
+function chooseNo(){ page("sad"); }
+
+function render(){
+  const q=qs[i];
+  if(!q){ page("final"); return; }
+
+  document.getElementById("count").textContent =
+    String(i+1).padStart(2,"0")+" / "+String(qs.length).padStart(2,"0");
+  document.getElementById("bar").style.width =
+    ((i+1)/qs.length*100)+"%";
+
+  document.getElementById("box").innerHTML =
+    '<div class="sticker">'+q[0]+'</div>'+
+    '<h2>'+q[1]+'</h2>'+
+    '<p>Type whatever genuinely comes to mind ✨</p>'+
+    '<textarea id="ans" placeholder="Type your answer here...">'+
+      (ans[i]||"")+
+    '</textarea>'+
+    '<div class="nav">'+
+      '<button class="back" onclick="prev()" '+(i===0?"disabled":"")+'>← Back</button>'+
+      '<button class="btn" onclick="next()">'+
+        (i===qs.length-1?"Finish ✨":"Next →")+
+      '</button>'+
+    '</div>';
+}
+
+function next(){
+  const field=document.getElementById("ans");
+  if(!field) return;
+
+  const value=field.value.trim();
+  if(!value){
+    field.focus();
+    return;
+  }
+
+  ans[i]=value;
+
+  if(i < qs.length-1){
+    i++;
+    render();
+  }else{
+    page("final");
+  }
+}
+
+function prev(){
+  const field=document.getElementById("ans");
+  if(field) ans[i]=field.value.trim();
+
+  if(i>0){
+    i--;
+    render();
+  }
+}
+
+function submit(){
+  const data={
+    time:new Date().toISOString(),
+    answers:ans
+  };
+
+  localStorage.setItem("samaira_answers",JSON.stringify(data));
+
+  const netlifyForm=document.getElementById("netlifyForm");
+  if(netlifyForm){
+    document.getElementById("netlifyAnswers").value=JSON.stringify(data);
+    const body=new URLSearchParams(new FormData(netlifyForm)).toString();
+    fetch("/",{
+      method:"POST",
+      headers:{"Content-Type":"application/x-www-form-urlencoded"},
+      body:body
+    }).catch(()=>{});
+  }
+
+  document.getElementById("status").innerHTML=
+    '<div class="status">💌 Submitted! You can submit again anytime.<br><br>'+
+    '<button class="back" style="width:100%;margin-top:8px" onclick="exportAnswers()">📄 Save Answers</button></div>';
+}
+
+function exportAnswers(){
+  const data=localStorage.getItem("samaira_answers");
+  if(!data)return;
+
+  const blob=new Blob([data],{type:"application/json"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="samaira_answers.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+</script></body></html>
